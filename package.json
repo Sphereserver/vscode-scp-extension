@@ -3,12 +3,12 @@
   "displayName": "SphereScript for SphereServer-X",
   "description": "Syntax highlighting for SphereServer-X script files (scp)",
   "publisher": "sphereserver-uo",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "license": "MIT",
   "icon": "images/icon.png",
   "repository": {
     "type": "git",
-    "url": "git://github.com/Sphereserver/vscode-scp-extension.git"
+    "url": "https://github.com/BlackBoxEngineering/vscode-scp-extension.git"
   },
   "engines": {
     "vscode": "^1.80.0"
@@ -21,9 +21,7 @@
       {
         "id": "scp",
         "aliases": [
-          "SphereScript",
-          "SphereScript-X",
-          "scp"
+          "SCP Script"
         ],
         "extensions": [
           ".scp"
@@ -39,6 +37,11 @@
       }
     ]
   },
+  "files": [
+    "syntaxes",
+    "language-configuration.json",
+    "images"
+  ],
   "devDependencies": {
     "vscode-tmgrammar-test": "^0.1.1",
     "@vscode/vsce": "^1.103.1"
